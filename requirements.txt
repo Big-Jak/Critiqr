@@ -1,0 +1,15 @@
+# Core requirements to run the website locally
+Django>=4.2,<5.0
+python-dotenv>=1.0.0
+pypdf>=3.0.0
+anthropic>=0.34.0
+
+# Optional: only needed if you switch DATABASES in project/settings.py
+# from SQLite (the default) to MySQL
+# mysqlclient>=2.2.0
+
+# Optional: only needed for the model-training/evaluation scripts
+# (baseline_model.py, evaluate.py), not for running the website itself
+# pandas>=2.0.0
+# scikit-learn>=1.4.0
+# scipy>=1.11.0
